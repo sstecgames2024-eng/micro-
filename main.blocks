@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="dIt4VRgL5i5AaD{].v1O">sprite</variable></variables><block type="pxt-on-start" id="*g83|Te~-ezC5WSl#Q+;" x="0" y="0"><statement name="HANDLER"><block type="game_set_score" id="9=mEaM%*2Rl/f4#D6vnZ"><value name="points"><shadow type="math_number" id="Qc|B*X~j%oTCfZ[|k1Bh"><field name="NUM">0</field></shadow></value><next><block type="game_start_countdown" id="[/]F3xo^..nbc5uHXKV0"><value name="duration"><shadow type="math_number" id="|uM.t08U34duZpQ|+fd}"><field name="NUM">10000</field></shadow></value><next><block type="music_playable_play" id="q(s((lkM#f(:hAD4PAzx"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="%4=o%LTAfg[c=BdsVWqs"><value name="melody"><shadow type="melody_editor" id="J[Abqc:Z,HHQ;3c6S;#("><field name="melody">"- - - - - - - - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="Q[VSW_2s}NP5C;l]Y0J="><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow><block type="music_string_playable" id="pLiCEn65^djOLfD:WMq2"><value name="melody"><shadow type="melody_editor" id="pRCA+D]$3H_FnwTMdsyt"><field name="melody">"C D E F G A B C5 "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="cfAGjl=~*tV]}Tkd:E~4"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></block></value></block></next></block></next></block></statement></block><block type="device_button_event" id="wNuW~_,A$P!iCKy3jHsj" x="130" y="240"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_number" id="0Nj-GT5%uP?H6+l9~9Nb"><value name="number"><shadow type="math_number" id="=`c)xs1`1W?ea}*h}:Sq"><field name="NUM">1.1</field></shadow></value><next><block type="game_set_score" id="?$]y~C~B{7c6khD~*=BP"><value name="points"><shadow type="math_number" id="R.]R2luh@IVDTnl1_6G1"><field name="NUM">1</field></shadow><block type="game_score" id="Z!RAx1e-!{w{lv.hotpS"></block></value><next><block type="device_show_leds" id="CSqDsPp+9oSv_D*5xH%z"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="qXtvDCEYtlx+d~8}]T_|"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . # . .
+        `</field></block></next></block></next></block></next></block></statement></block></xml>
